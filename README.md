@@ -1,4 +1,4 @@
-# Hi, I'm Lakshay 👋
+# Hi, I'm Lakshay 
 
 ### Aspiring Software Development Engineer | Full-Stack Developer
 
