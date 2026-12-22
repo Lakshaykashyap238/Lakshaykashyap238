@@ -69,7 +69,7 @@ A text-to-speech project. Visit the repository for its current implementation an
 
 - **LinkedIn:** [linkedin.com/in/lakshay-kashyap-bab266399](https://linkedin.com/in/lakshay-kashyap-bab266399)
 - **GitHub:** [github.com/Lakshaykashyap238](https://github.com/Lakshaykashyap238)
-- **Website:** [travelinhimachal.in](https://travelinhimachal.in)
+
 
 ---
 
