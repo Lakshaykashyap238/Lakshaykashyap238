@@ -1,4 +1,4 @@
-# Hi, I'm Lakshay 
+# Hi, I'm Lakshay 👋
 
 ### Aspiring Software Development Engineer | Full-Stack Developer
 
@@ -45,7 +45,7 @@ An e-commerce web application with product browsing, customer authentication, ca
 [Source Code](https://github.com/Lakshaykashyap238/Infinity-Line)
 
 ### [CinBook](https://github.com/Lakshaykashyap238/cinBook)
-A project in development that brings together movie and show discovery with cinema ticket booking.
+A frontend-focused hackathon project built around the challenge of creating a better, more user-friendly UI for the cinema seat-locking experience.
 
 [Source Code](https://github.com/Lakshaykashyap238/cinBook)
 
