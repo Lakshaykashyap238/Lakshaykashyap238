@@ -55,9 +55,44 @@ I'm a Computer Science undergraduate (2023–2027) interested in building practi
   </a>
 </p>
 
-A travel discovery and booking web application focused on exploring destinations and arranging travel services in Himachal Pradesh.
+A full-stack travel discovery and cab-booking platform for exploring Himachal Pradesh, with online booking requests, private booking tracking, a real-time admin dashboard, and an AI-powered travel assistant.
 
-**Tech:** Astro, React, TypeScript, Tailwind CSS, Supabase  
+**Customer Features**
+- Explore Himachal tour packages and destination guides.
+- Browse available cars and vehicle details, including seating, luggage capacity, features, and pricing.
+- Book tours and private cabs through an online booking form.
+- Choose travel details and submit a booking request without making an online payment.
+- Receive a booking reference and a private tracking link.
+- Track booking status, including pending, accepted, rejected, completed, and cancelled.
+- Contact the travel team through phone, WhatsApp, and email.
+- Browse customer reviews and business information.
+
+**AI Travel Assistant & Smart Search**
+- AI-powered assistant to help plan trips across Himachal Pradesh.
+- Ask questions about destinations, tour packages, vehicles, and estimated travel budgets.
+- English and Hindi language support with automatic language mode.
+- Smart destination search with relevant attraction recommendations and photos.
+- Voice input and AI-generated text-to-speech responses.
+
+**Admin Dashboard**
+- Secure staff sign-in with role-based owner and staff access.
+- Real-time booking inbox with instant new-booking alerts.
+- Review booking requests and update their status.
+- Manage tour packages, cars, destinations, and attractions.
+- Manage customer reviews and business information.
+- Manage staff access and roles.
+- Publish catalogue and content changes to the live website.
+
+**Technical Features**
+- Static site generation for fast page delivery and search-engine accessibility.
+- Supabase PostgreSQL database with Row Level Security.
+- Supabase Edge Functions for booking, publishing, AI assistant, search, and speech features.
+- Real-time updates using Supabase Realtime.
+- Protected booking tracking using private token-based links.
+- Cloudflare Turnstile bot protection and server-side rate limiting.
+- GitHub Actions workflows for deployment and automated backups.
+
+**Tech:** Astro, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Supabase Edge Functions, Gemini API, Cloudflare Turnstile, Cloudflare Pages, GitHub Actions  
 [Live Website](https://travelinhimachal.in) · [Source Code](https://github.com/Lakshaykashyap238/travel-in-himachal)
 
 ### [Infinity Line](https://github.com/Lakshaykashyap238/Infinity-Line)
