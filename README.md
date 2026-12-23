@@ -55,42 +55,43 @@ I'm a Computer Science undergraduate (2023–2027) interested in building practi
   </a>
 </p>
 
-A full-stack travel discovery and cab-booking platform for exploring Himachal Pradesh, with online booking requests, private booking tracking, a real-time admin dashboard, and an AI-powered travel assistant.
+A full-stack travel platform for exploring Himachal Pradesh, discovering tour packages and vehicles, and submitting cab or tour booking requests. It also includes private booking tracking, an admin dashboard, and an AI-powered travel assistant.
 
-**Customer Features**
-- Explore Himachal tour packages and destination guides.
-- Browse available cars and vehicle details, including seating, luggage capacity, features, and pricing.
-- Book tours and private cabs through an online booking form.
-- Choose travel details and submit a booking request without making an online payment.
-- Receive a booking reference and a private tracking link.
-- Track booking status, including pending, accepted, rejected, completed, and cancelled.
-- Contact the travel team through phone, WhatsApp, and email.
-- Browse customer reviews and business information.
+<details>
+  <summary>View features and technical details</summary>
 
-**AI Travel Assistant & Smart Search**
-- AI-powered assistant to help plan trips across Himachal Pradesh.
-- Ask questions about destinations, tour packages, vehicles, and estimated travel budgets.
-- English and Hindi language support with automatic language mode.
-- Smart destination search with relevant attraction recommendations and photos.
-- Voice input and AI-generated text-to-speech responses.
+  **Customer Features**
+  - Explore Himachal tour packages and destination guides.
+  - Browse cars and vehicle details, including seating, luggage capacity, features, and pricing.
+  - Submit tour and private cab booking requests without online payment.
+  - Receive a booking reference and private tracking link.
+  - Track booking status: pending, accepted, rejected, completed, or cancelled.
+  - Contact the travel team through phone, WhatsApp, and email.
+  - Browse customer reviews and business information.
 
-**Admin Dashboard**
-- Secure staff sign-in with role-based owner and staff access.
-- Real-time booking inbox with instant new-booking alerts.
-- Review booking requests and update their status.
-- Manage tour packages, cars, destinations, and attractions.
-- Manage customer reviews and business information.
-- Manage staff access and roles.
-- Publish catalogue and content changes to the live website.
+  **AI Travel Assistant & Smart Search**
+  - Get AI-powered help planning trips across Himachal Pradesh.
+  - Ask about destinations, tour packages, vehicles, and estimated travel budgets.
+  - Use English or Hindi, with automatic language mode.
+  - Search destinations and discover relevant attractions with photos.
+  - Use voice input and AI-generated text-to-speech responses.
 
-**Technical Features**
-- Static site generation for fast page delivery and search-engine accessibility.
-- Supabase PostgreSQL database with Row Level Security.
-- Supabase Edge Functions for booking, publishing, AI assistant, search, and speech features.
-- Real-time updates using Supabase Realtime.
-- Protected booking tracking using private token-based links.
-- Cloudflare Turnstile bot protection and server-side rate limiting.
-- GitHub Actions workflows for deployment and automated backups.
+  **Admin Dashboard**
+  - Secure staff sign-in with role-based owner and staff access.
+  - Real-time booking inbox with instant new-booking alerts.
+  - Review booking requests and update their status.
+  - Manage tour packages, cars, destinations, attractions, customer reviews, and business information.
+  - Manage staff access and roles, and publish catalogue/content changes.
+
+  **Technical Features**
+  - Astro static site generation.
+  - Supabase PostgreSQL database with Row Level Security.
+  - Supabase Edge Functions for booking, publishing, AI assistant, search, and speech features.
+  - Real-time updates using Supabase Realtime.
+  - Private token-based booking tracking links.
+  - Cloudflare Turnstile bot protection and server-side rate limiting.
+  - GitHub Actions workflows for deployment and automated backups.
+</details>
 
 **Tech:** Astro, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Supabase Edge Functions, Gemini API, Cloudflare Turnstile, Cloudflare Pages, GitHub Actions  
 [Live Website](https://travelinhimachal.in) · [Source Code](https://github.com/Lakshaykashyap238/travel-in-himachal)
@@ -103,30 +104,31 @@ A full-stack travel discovery and cab-booking platform for exploring Himachal Pr
   </a>
 </p>
 
-A full-stack e-commerce web application designed to provide a smooth online shopping experience, with separate customer and admin functionality.
+A full-stack e-commerce web application with customer shopping features and a separate admin dashboard for managing products and orders.
 
-**Customer Features**
-- User registration and login.
-- Secure JWT-based authentication.
-- Browse products and manage a shopping cart.
-- Select product size and color.
-- Add or remove cart items and manage item quantities.
-- Checkout with Cash on Delivery (COD).
-- Automatic delivery charge calculation.
-- Free delivery on orders above ₹999.
+<details>
+  <summary>View features and technical details</summary>
 
-**Admin Features**
-- Dedicated admin login and dashboard.
-- Role-based access for customers and admins.
-- Product management.
-- Order management.
-- Admin-side notifications.
+  **Customer Features**
+  - User registration and login with JWT-based authentication.
+  - Browse products and manage a shopping cart.
+  - Select product size and color.
+  - Add or remove cart items and manage item quantities.
+  - Checkout with Cash on Delivery (COD).
+  - Automatic delivery charge calculation and free delivery on orders above ₹999.
 
-**Technical Features**
-- RESTful API development and frontend-backend integration.
-- Protected routes and role-based authorization.
-- MongoDB database integration with Mongoose.
-- Separate customer and admin authentication handling.
+  **Admin Features**
+  - Dedicated admin login and dashboard.
+  - Role-based access for customers and admins.
+  - Product management and order management.
+  - Admin-side notifications.
+
+  **Technical Features**
+  - RESTful API development and frontend-backend integration.
+  - Protected routes and role-based authorization.
+  - MongoDB database integration with Mongoose.
+  - Separate customer and admin authentication handling.
+</details>
 
 **Tech:** React, JavaScript, CSS, Node.js, Express.js, MongoDB, Mongoose, JWT  
 [Source Code](https://github.com/Lakshaykashyap238/Infinity-Line)
