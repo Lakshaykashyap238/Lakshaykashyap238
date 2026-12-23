@@ -83,6 +83,7 @@ An e-commerce web application with product browsing, customer authentication, ca
 
 A frontend-focused hackathon project built around the challenge of creating a better, more user-friendly UI for the cinema seat-locking experience.
 
+**Tech:** React, TypeScript, CSS  
 [Source Code](https://github.com/Lakshaykashyap238/cinBook)
 
 ### [Text-to-Speech](https://github.com/Lakshaykashyap238/text-to-speech)
