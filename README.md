@@ -68,7 +68,7 @@ A travel discovery and booking web application focused on exploring destinations
   </a>
 </p>
 
-An e-commerce web application with product browsing, customer authentication, cart functionality, and admin-side features.
+An e-commerce web application with product browsing,product rating, customer authentication, cart functionality,order tracking, and admin-side features.
 
 **Tech:** React, JavaScript, Node.js, Express.js, MongoDB  
 [Source Code](https://github.com/Lakshaykashyap238/Infinity-Line)
