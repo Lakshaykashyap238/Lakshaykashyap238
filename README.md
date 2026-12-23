@@ -90,6 +90,7 @@ A frontend-focused hackathon project built around the challenge of creating a be
 
 A text-to-speech project. Visit the repository for its current implementation and details.
 
+**Tech:** Python  
 [Source Code](https://github.com/Lakshaykashyap238/text-to-speech)
 
 ---
