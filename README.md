@@ -68,9 +68,32 @@ A travel discovery and booking web application focused on exploring destinations
   </a>
 </p>
 
-An e-commerce web application with product browsing,product rating, customer authentication, cart functionality,order tracking, and admin-side features.
+A full-stack e-commerce web application designed to provide a smooth online shopping experience, with separate customer and admin functionality.
 
-**Tech:** React, JavaScript, Node.js, Express.js, MongoDB  
+**Customer Features**
+- User registration and login.
+- Secure JWT-based authentication.
+- Browse products and manage a shopping cart.
+- Select product size and color.
+- Add or remove cart items and manage item quantities.
+- Checkout with Cash on Delivery (COD).
+- Automatic delivery charge calculation.
+- Free delivery on orders above ₹999.
+
+**Admin Features**
+- Dedicated admin login and dashboard.
+- Role-based access for customers and admins.
+- Product management.
+- Order management.
+- Admin-side notifications.
+
+**Technical Features**
+- RESTful API development and frontend-backend integration.
+- Protected routes and role-based authorization.
+- MongoDB database integration with Mongoose.
+- Separate customer and admin authentication handling.
+
+**Tech:** React, JavaScript, CSS, Node.js, Express.js, MongoDB, Mongoose, JWT  
 [Source Code](https://github.com/Lakshaykashyap238/Infinity-Line)
 
 ### [CinBook](https://github.com/Lakshaykashyap238/cinBook)
