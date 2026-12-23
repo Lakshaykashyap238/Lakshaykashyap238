@@ -48,23 +48,45 @@ I'm a Computer Science undergraduate (2023–2027) interested in building practi
 ## Featured Projects
 
 ### [Travel In Himachal](https://travelinhimachal.in)
+
+<p align="center">
+  <a href="https://travelinhimachal.in">
+    <img src="assets/projects/travelinhimachal.png" alt="Travel In Himachal website homepage preview" width="100%" />
+  </a>
+</p>
+
 A travel discovery and booking web application focused on exploring destinations and arranging travel services in Himachal Pradesh.
 
 **Tech:** Astro, React, TypeScript, Tailwind CSS, Supabase  
 [Live Website](https://travelinhimachal.in) · [Source Code](https://github.com/Lakshaykashyap238/travel-in-himachal)
 
 ### [Infinity Line](https://github.com/Lakshaykashyap238/Infinity-Line)
+
+<p align="center">
+  <a href="https://github.com/Lakshaykashyap238/Infinity-Line">
+    <img src="assets/projects/Infinityline.jpg" alt="Infinity Line e-commerce homepage preview" width="100%" />
+  </a>
+</p>
+
 An e-commerce web application with product browsing, customer authentication, cart functionality, and admin-side features.
 
 **Tech:** React, JavaScript, Node.js, Express.js, MongoDB  
 [Source Code](https://github.com/Lakshaykashyap238/Infinity-Line)
 
 ### [CinBook](https://github.com/Lakshaykashyap238/cinBook)
+
+<p align="center">
+  <a href="https://github.com/Lakshaykashyap238/cinBook">
+    <img src="assets/projects/cinBook.png" alt="CinBook cinema seat selection interface preview" width="100%" />
+  </a>
+</p>
+
 A frontend-focused hackathon project built around the challenge of creating a better, more user-friendly UI for the cinema seat-locking experience.
 
 [Source Code](https://github.com/Lakshaykashyap238/cinBook)
 
 ### [Text-to-Speech](https://github.com/Lakshaykashyap238/text-to-speech)
+
 A text-to-speech project. Visit the repository for its current implementation and details.
 
 [Source Code](https://github.com/Lakshaykashyap238/text-to-speech)
