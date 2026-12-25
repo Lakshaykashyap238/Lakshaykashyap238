@@ -135,13 +135,18 @@ A full-stack e-commerce web application with customer shopping features and a se
 
 ### [CinBook](https://github.com/Lakshaykashyap238/cinBook)
 
-<p align="center">
-  <a href="https://github.com/Lakshaykashyap238/cinBook">
-    <img src="assets/projects/cinBook.png" alt="CinBook cinema seat selection interface preview" width="100%" />
-  </a>
-</p>
-
 A frontend-focused hackathon project built around the challenge of creating a better, more user-friendly UI for the cinema seat-locking experience.
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/projects/cinBook.png" alt="CinBook seat selection interface" width="100%" /></td>
+    <td width="50%"><img src="assets/projects/cinBookHome.png" alt="CinBook home screen" width="100%" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/projects/cinBookLogin.png" alt="CinBook login screen" width="100%" /></td>
+    <td width="50%"><img src="assets/projects/cinbooklang.png" alt="CinBook language selection screen" width="100%" /></td>
+  </tr>
+</table>
 
 **Tech:** React, TypeScript, CSS  
 [Source Code](https://github.com/Lakshaykashyap238/cinBook)
