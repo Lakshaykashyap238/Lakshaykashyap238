@@ -182,4 +182,4 @@ A text-to-speech project. Visit the repository for its current implementation an
 
 ---
 
-*Always learning, building, and improving one project at a time.*
+*Always learning, building and  improving myself *
