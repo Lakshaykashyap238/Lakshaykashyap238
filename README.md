@@ -98,11 +98,16 @@ A full-stack travel platform for exploring Himachal Pradesh, discovering tour pa
 
 ### [Infinity Line](https://github.com/Lakshaykashyap238/Infinity-Line)
 
-<p align="center">
-  <a href="https://github.com/Lakshaykashyap238/Infinity-Line">
-    <img src="assets/projects/Infinityline.jpg" alt="Infinity Line e-commerce homepage preview" width="100%" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/Lakshaykashyap238/Infinity-Line"><img src="assets/projects/Infinityline.jpg" alt="Infinity Line storefront homepage" width="100%" /></a></td>
+    <td width="50%"><img src="assets/projects/Cart.png" alt="Infinity Line shopping cart" width="100%" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/projects/signIn.png" alt="Infinity Line sign-in screen" width="100%" /></td>
+    <td width="50%"><img src="assets/projects/Screenshot 2026-11-22 005527.png" alt="Infinity Line additional interface screenshot" width="100%" /></td>
+  </tr>
+</table>
 
 A full-stack e-commerce web application with customer shopping features and a separate admin dashboard for managing products and orders.
 
