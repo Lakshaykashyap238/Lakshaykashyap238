@@ -105,7 +105,7 @@ A full-stack travel platform for exploring Himachal Pradesh, discovering tour pa
   </tr>
   <tr>
     <td width="50%"><img src="assets/projects/signIn.png" alt="Infinity Line sign-in screen" width="100%" /></td>
-    <td width="50%"><img src="assets/projects/404.png" alt="Infinity Line additional interface screenshot" width="100%" /></td>
+    <td width="50%"><img src="assets/projects/productdetails.png" alt="Infinity Line product details page" width="100%" /></td>
   </tr>
 </table>
 
